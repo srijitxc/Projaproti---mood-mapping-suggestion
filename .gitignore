@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment / secrets
+.env
+.env.*
+
+# Node / frontend builds
+node_modules/
+dist/
+projapoti/projapoti/node_modules/
+projapoti/projapoti/dist/
+frontend/node_modules/
+frontend/dist/
+
+# Large unused archives, raw training data & unused model weights
+archive (2)/
+archive (2).zip
+datasets/credits.csv
+model.h5
+emotion_log_*.csv
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db

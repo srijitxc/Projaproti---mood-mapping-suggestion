@@ -1,0 +1,16 @@
+.git
+.venv
+.vscode
+__pycache__
+*.pyc
+.env
+.env.*
+archive (2)
+archive (2).zip
+datasets/credits.csv
+docs
+frontend
+model.h5
+emotion_log_*.csv
+projapoti/projapoti/node_modules
+projapoti/projapoti/dist
